@@ -17,6 +17,21 @@
   status: working_paper
   source: Crossref record for DOI 10.2139/ssrn.6643579 (deposited 2026-04-24)
   verified: true
+- id: ananou2026auction-menus
+  title: 'Auction menus and the relative price of maturities: Evidence from multi-instrument operations in WAEMU'
+  type: working_paper
+  date: '2026'
+  language: en
+  authors: [Foly Ananou]
+  venue_or_outlet: SSRN
+  url: https://doi.org/10.2139/ssrn.7812001
+  doi: 10.2139/ssrn.7812001
+  pdf: ''
+  abstract: On UMOA-Titres, sovereigns increasingly sell bills (BAT) and bonds (OAT) under one target in the same operation. With a bill, the OAT curve slopes down; without one, it slopes up, a gap of about 0.4 to 1.0 percentage point per log-year of maturity.
+  tags: [WAEMU, sovereign debt]
+  status: working_paper
+  source: Crossref record for DOI 10.2139/ssrn.7812001 (created 2026-12-23; sole author Foly Ananou with ORCID 0009-0008-7357-0369, WAEMU topic); also listed by OpenAlex A5107398670
+  verified: true
 - id: ananou2015taxgap
   title: Exploring the dynamic of the tax gap in Africa
   type: working_paper
